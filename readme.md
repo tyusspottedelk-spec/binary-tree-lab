@@ -61,8 +61,9 @@ This file contains unit tests to validate your implementations. You do not need 
 
 1. **Fork and Clone**
    ```bash
-   git clone https://github.com/your-org/binary-tree-lab.git
+   git clone https://github.com/<your-username>/binary-tree-lab.git
    cd binary-tree-lab
+   ```
 
 ## Open and Run
 
@@ -72,7 +73,7 @@ Open the project in your Python-friendly IDE (such as VSCode, PyCharm, or Replit
 
 ## Implementation Details
 
-The starter code includes function definitions for `max_depth` and `lowest_common_ancestor`, each containing a `pass` statement. These placeholders indicate where you should implement your logic.
+The `binary_tree_lab.py` file contains the implementations of `max_depth` and `lowest_common_ancestor`.
 
 ### Steps to Implement
 
@@ -115,8 +116,9 @@ The starter code includes function definitions for `max_depth` and `lowest_commo
 To validate your code, run the test suite with:
 
 ```bash
-python binary_tree_tests.py
+python3 binary_tree_tests.py
 ```
+Run the command from the project root. If your system uses `python` for Python 3, `python binary_tree_tests.py` also works.
 Make sure all tests pass before submission.
 
 4. **Push and Merge**:
@@ -131,8 +133,7 @@ Make sure all tests pass before submission.
 
 ### Best Practice Documentation Steps
 
-- **Comment your logic**: Especially around recursive or loop-based behavior.
-- **Explain your thinking** in your function definitions.
+- **Document your logic**: Function docstrings explain the recursive and BST traversal behavior.
 - **README**: Make sure your repo’s README includes how to run the project.
 - **Clean Up**:
   - Remove debug prints.
